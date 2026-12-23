@@ -86,44 +86,48 @@ export const skills = {
 
 export const projects = [
   {
-    title: 'Portafolio Proyecto Final',
-    category: 'Frontend + Backend',
+    title: 'Taller Mecánico — Sistema Web y Turnos',
+    category: 'Web / Fullstack / Sistema de Gestión',
     description:
-      'Sitio web profesional desarrollado como proyecto final integrador. Combina frontend responsivo con una arquitectura backend estructurada, aplicando patrones de diseño y buenas prácticas de código limpio.',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'Bootstrap'],
-    highlights: ['Diseño responsive mobile-first', 'Código modular y semántico', 'Optimización de rendimiento'],
+      'Aplicación web desarrollada en Django para un taller mecánico. Permite registrarse, iniciar sesión, gestionar un perfil con avatar, reservar turnos para revisión del vehículo (con seguimiento de atención desde el panel admin) y explorar un catálogo de productos y proveedores con buscador y CRUD exclusivo para staff.',
+    tech: ['Python', 'Django', 'SQLite', 'Pillow', 'HTML / CSS'],
+    highlights: ['Registro, login y perfil editable con foto de avatar',
+      'Reserva de turnos con control de estado en Django Admin',
+      'CRUD de productos y proveedores con buscador y permisos de staff'],
     color: 'amber',
-    link: 'https://github.com/LeandroGarro',
+    link: 'https://github.com/LeanGarro/Proyecto_Final', // link a mi perfil, después pongo el repo específico
   },
   {
-    title: 'Sistema de Gestión (CoderHouse)',
-    category: 'Python',
+    title: 'Sistema de Gestión — Estudio de Pilates',
+    category: 'Web / Fullstack / Sistema de Gestión',
     description:
-      'Proyecto del curso de Python en CoderHouse. Aplicación de consola con arquitectura orientada a objetos, manejo de archivos, validación de datos y persistencia. Resuelve la problemática de registrar y consultar información de forma eficiente.',
-    tech: ['Python', 'OOP', 'Archivos', 'SQLite'],
-    highlights: ['POO aplicada a casos reales', 'CRUD completo con persistencia', 'Validación y manejo de errores'],
+      'Aplicación web hecha para un estudio de pilates real que necesitaba dejar de depender de planillas de Excel. Centraliza en un solo lugar la gestión de alumnas, turnos y asistencia, cuponeras de recuperación, liquidación de profesores, inventario, finanzas con auditoría y un panel de inicio con gráficos',
+    tech: ['Python', 'Django 5', 'SQLite / PostgreSQL', 'Bootstrap', 'Chart.js'],
+    highlights: ['Agenda automática con cupos y alertas médicas',
+      'Permisos por rol, auditoría y liquidaciones',
+      'Instalador para Windows (Inno Setup + VBS)',],
     color: 'blue',
-    link: 'https://github.com/LeandroGarro',
+    link: 'https://github.com/LeanGarro/proyecto_pilates', // TODO: poner el repo específico
   },
   {
-    title: 'E-commerce Frontend (CoderHouse)',
-    category: 'Frontend',
+    title: 'RemitoScan — Procesador de Remitos',
+    category: 'Backend / Automatización & OCR',
     description:
-      'Tienda online desarrollada en el curso de Frontend de CoderHouse. Interfaz completa con catálogo de productos, carrito de compras dinámico y checkout simulado. Enfoque en UX, accesibilidad y diseño adaptativo.',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'Bootstrap'],
-    highlights: ['Carrito funcional con JS vanilla', 'Catálogo filtrable y dinámico', 'Diseño accesible y responsive'],
+      'Sistema backend para el procesamiento automático de remitos logísticos. Recibe PDFs escaneados multipágina, los divide y procesa de forma asíncrona aplicando OCR para extraer datos estructurados, derivándolos a una cola de revisión humana con trazabilidad completa.',
+    tech: ['Python 3.11+', 'Django 5', 'Django REST Framework', 'PostgreSQL 16', 'Celery', 'Redis', 'Tesseract OCR', 'Docker'],
+    highlights: ['Procesamiento asíncrono', 'Arquitectura modular y auditable', 'Calidad y entorno listo para escalar'],
     color: 'emerald',
-    link: 'https://github.com/LeandroGarro',
+    link: 'https://github.com/LeanGarro/remitoscan', // TODO: poner el repo específico
   },
   {
-    title: 'Scripts de Automatización',
-    category: 'Python',
+    title: 'Landing Page de Portafolio',
+    category: 'Frontend / Desarrollo Web',
     description:
-      'Colección de utilidades y scripts en Python para automatizar tareas repetitivas: procesamiento de datos, generación de reportes y manipulación de archivos. Pensados para reducir trabajo manual y mejorar la eficiencia.',
-    tech: ['Python', 'Automatización', 'CLI'],
-    highlights: ['Automatización de tareas manuales', 'Procesamiento por lotes', 'Interfaz CLI intuitiva'],
+      'Sitio web estático tipo landing page diseñado para presentarme como desarrollador y centralizar mis proyectos. Construido desde cero sin frameworks pesados, priorizando una estructura clara, carga rápida y navegación sencilla.',
+    tech: ['HTML', 'CSS3', 'JavaScript', 'Bootstrap'],
+    highlights: ['Arquitectura liviana', 'Diseño adaptable', 'Organización modular'],
     color: 'rose',
-    link: 'https://github.com/LeandroGarro',
+    link: 'https://github.com/LeanGarro/Portafolio-Personal-main',
   },
 ];
 
